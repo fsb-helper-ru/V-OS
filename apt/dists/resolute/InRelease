@@ -5,31 +5,31 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: resolute
 Components: main
-Date: Fri, 04 Dec 2026 03:33:25 +0000
+Date: Fri, 04 Dec 2026 16:44:50 +0000
 Description: Updates of V-OS
 Label: V-OS
 Origin: V-OS
 Suite: resolute
 MD5Sum:
- b19264d736c7853f88fa0666e591e81a             8045 main/binary-amd64/Packages
- 8939dbc417804c7a3ad1eb3da9b6df7e             2030 main/binary-amd64/Packages.gz
- b126bc51003ec71e83c766408039d2c9             1972 main/binary-amd64/Packages.xz
+ 3e99393f872aa968b791656ff23bd549            10392 main/binary-amd64/Packages
+ 117c974383221ec95458abe6e3841145             3061 main/binary-amd64/Packages.gz
+ 0f32814bb99c9b2393c504a140458a7d             2940 main/binary-amd64/Packages.xz
 SHA1:
- 04e4a55c46834a0b31da52943402e228edb0b2e3             8045 main/binary-amd64/Packages
- 2817afcc6c5f33185f0de439fbd44673857513ee             2030 main/binary-amd64/Packages.gz
- ec643fb308dfb20ad42baf05c8b949fe28281497             1972 main/binary-amd64/Packages.xz
+ a77ba3c9884d576b9b5528166c7c88fde3cc35dc            10392 main/binary-amd64/Packages
+ 00d5280f763a75fa1b105e5725a761158f7c88f0             3061 main/binary-amd64/Packages.gz
+ 39f050f865eeecb77e69cea0524c349c8fa6fe40             2940 main/binary-amd64/Packages.xz
 SHA256:
- ee185758c5b01ad91ea0ef0fa5c8b9f37ffdb2ec835fff9b35e99f8a370437b9             8045 main/binary-amd64/Packages
- fb3b3fb1794064c1251f0620188c954dd5015ff12a37e32a1867f5741a2910b8             2030 main/binary-amd64/Packages.gz
- c5f6178562a575b33599ec9bd712918326a95fd54caee502fa76f9d98f6d2f23             1972 main/binary-amd64/Packages.xz
+ 51a765f89553a14468a17bee30a5ec0598bee9600b900de7a4d215270985d21a            10392 main/binary-amd64/Packages
+ 957723a000b003819af7c490ef841198bdad67340320a0c6e24b68b174deb828             3061 main/binary-amd64/Packages.gz
+ af501d358d810fdd74af352e4f7e168e7fe368e29c937e318b6459adcbc7ec7e             2940 main/binary-amd64/Packages.xz
 SHA512:
- 5d702b45a06a5e4ca53ba4925624243cf263da9e38a94c2159be3e3a5b842c1e56d52948409756940cc18bf131a856d33319d7009d57d6948f867b090ba0fbfa             8045 main/binary-amd64/Packages
- 4dc77ce676cc111b0250f38d589671fa52489c5c3bc19c5d17266b1a19a5dae10b97f55c1887ecc9cb05b1a16313a9628bc70b5ca30e8d4c1f748cd9183c65b1             2030 main/binary-amd64/Packages.gz
- 7a649d70a7b3a36d07b1c8a1092042b898d3a7dd89de2dc2b9896d5f881e972e019040a455a890de9aa2ac02c4611801e1f69db6e56a776eda75f90ee6cf608b             1972 main/binary-amd64/Packages.xz
+ 70d48dd3699967ea95a3617e5fcc0b57bf25e7bf1f9ff3cee42f9754983c9482e4fdeb5ff25309182373391d7bee7fc28b62f6215a39c1770361b6970050e7a7            10392 main/binary-amd64/Packages
+ f43922af342b58745fbf07a34a1d0c9ad9ce044075dc723fc1ef05cb7546631e4568a65eacfde010bd28882469e4c73e8fdf00835b96d04c3c6389a4cad4f5c7             3061 main/binary-amd64/Packages.gz
+ 1e973faf88f71406676f8f9b0fb7c8c92fd2bed884cfbb1a412816aab7b29b1e332095be83e1612dbdc80d4ba2e93bf2dbfdc9cc8bb9da4763a01696182e4616             2940 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSUu33DrhmzOa+iuDvBbrhGmFw/NAUCaxI0hQAKCRDBbrhGmFw/
-NIlPAQCbpHASymHQUn6X3W6zZQ17JfJ6wNTFlb9FX7Pyb2tclQD+J+ctq7efZ6Vp
-zDW54eO+1UVdbGQt7J3zvenATWERbwI=
-=r+MC
+iHUEARYKAB0WIQSUu33DrhmzOa+iuDvBbrhGmFw/NAUCaxLuAgAKCRDBbrhGmFw/
+NLkPAP0SD50PN/JtCKo+zWp538d/j3WGOKHc451wFAfl7bo4GwD9HCiLUPnsf8fL
+/3uFIUu2YCKM9zL78qE6KJTinPjETQk=
+=c1eR
 -----END PGP SIGNATURE-----
