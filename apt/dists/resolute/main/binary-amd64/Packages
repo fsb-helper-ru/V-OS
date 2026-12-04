@@ -50,3 +50,27 @@ Description: Desktop of V-OS, on the foundations of Kubuntu
  Kubuntu and KDE Plasma (KWin and the services of the session). After
  installing, open “V-OS” and choose “Transform into V-OS”.
 
+Package: v-os
+Architecture: amd64
+Version: 0.4.3
+Priority: optional
+Section: x11
+Maintainer: V-OS <packages@v-os.invalid>
+Installed-Size: 46929
+Depends: plasma-workspace (>= 4:6.6), kwin-wayland (>= 4:6.6), qml6-module-org-kde-kirigami, qml6-module-org-kde-layershell, qml6-module-org-kde-pipewire, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtwebchannel, qml6-module-qtwebengine, flatpak, packagekit, ffmpeg, squashfs-tools, fonts-ibm-plex, pipewire-bin, kio6, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkdecorations3-6 (>= 4:6.4.90), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6pulseaudioqt5 (>= 1.6.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6windowsystem6 (>= 6.19.0), libpipewire-0.3-0t64 (>= 0.3.1), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.6.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6webenginecore6 (>= 6.8.2), libqt6webenginecore6-bin (>= 6.8.2), libqt6webenginequick6 (>= 6.9.1), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), qt6-declarative-private-abi (= 6.10.2), qt6-webengine-private-abi (= 6.10.2)
+Recommends: sddm (>= 0.21), wine64, wine, fonts-wine, clamav-daemon, clamav-freshclam
+Filename: pool/main/v/v-os/v-os_0.4.3_amd64.deb
+Size: 15310724
+MD5sum: 271aba7fbd11bd0462aed2ce7dd41efe
+SHA1: 051c7cc8c2c544ae32c1d373f4c72485742f7c89
+SHA256: d4220188f362d7123fcf58855f7d834be96a8579641658671a4e6a4d03df6ec5
+SHA512: bbb688ed35ab7805b2b8e7288517e57df706da6f52f5224a5c8835ade7e8e29c554707d1ed6165830ae800e0d2f40b0d3dfe96a7410fc4c02bc44386dc1d2df9
+Description: V-OS: the desktop, its programs and the system's own parts
+ V-OS: рабочий стол, окна, программы (настройки, файлы, браузер, защита,
+ центр приложений, обновления, драйверы, восстановление, установка программ),
+ экран входа, звуки и системные части V-OS.
+ .
+ V-OS: its desktop, window frames, applications (settings, files, browser,
+ protection, app centre, updates, drivers, recovery, a program installer),
+ login screen, sounds and the system's own parts.
+
